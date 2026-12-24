@@ -1,0 +1,97 @@
+import { work } from "../data";
+const cases = [
+  [
+    "ej2-pdf",
+    "document",
+    "syncfusion",
+    "PDF processing",
+    "How can a web app read an existing PDF, change its contents and save the result? That question connects the different parts of the EJ2 library I work on.",
+    "A document can render correctly but still behave unexpectedly when edited. I follow the file structure through the parser to understand how the library represents each object.",
+  ],
+  [
+    "qura-properties",
+    "house",
+    "qads",
+    "Real estate",
+    "Property seekers need to compare homes. People publishing listings also need a way to keep the information up to date.",
+    "On this project I worked across the entire request, from the React interface to the PHP code that reads or updates a listing in MySQL.",
+  ],
+  [
+    "billpro360",
+    "coding",
+    "qads",
+    "Invoicing",
+    "The client needed billing software that followed the way their business prepares invoices.",
+    "This was a useful contrast with Qura Properties. The central interaction here was preparing a bill rather than browsing a catalog.",
+  ],
+  [
+    "flarans",
+    "shop",
+    "we3x",
+    "Beauty services",
+    "A digital home for a beauty parlour and its services.",
+    "For a local salon, the visitor’s first question is often whether a particular service is available. The project gave me a chance to work on a service-led business website.",
+    "Flarans Diva Naturals is one of the local business websites I contributed to at We3x. The site introduces the salon to prospective customers.",
+  ],
+  [
+    "kendrix-pharma",
+    "document",
+    "we3x",
+    "Pharmaceuticals",
+    "A company website for a Karaikudi pharmaceutical business.",
+    "Visitors need a clear introduction to the company and the partnerships behind its work. That makes the organization itself the main subject of this site.",
+    "I contributed to the Kendrix Pharma website through We3x Technologies. The site introduces the company’s focus on medicine quality, affordability and manufacturing partnerships.",
+  ],
+  [
+    "vivisha",
+    "shop",
+    "we3x",
+    "Fashion retail",
+    "An online storefront for discovering clothing and shopping by category.",
+    "A shopper may think of an item as one design even when it comes in several sizes and colours. The experience needs to preserve those choices as the shopper moves from browsing to checkout.",
+    "I contributed to Vivisha Boutique through We3x Technologies. This project brought an e-commerce storefront into our local business portfolio.",
+  ],
+  [
+    "sm-lodge",
+    "house",
+    "we3x",
+    "Hospitality",
+    "A venue website for weddings, business events and celebrations.",
+    "Choosing a venue starts with an occasion and a space. This project puts the venue and booking enquiry at the centre of the customer journey.",
+    "I contributed to the SM Lodge & SM Mahal website through We3x. The site helps people explore event spaces and take the next step toward a booking.",
+  ],
+  [
+    "smart-drip",
+    "hardware",
+    null,
+    "Connected devices",
+    "How could nurses check multiple infusions from a single station?",
+    "The project received ₹1 lakh in funding through the UBA portal. My role combined software development with coordinating the team.",
+  ],
+  [
+    "smart-travel",
+    "hardware",
+    null,
+    "Embedded systems",
+    "A driver approaching a bend needs to know both how far away it is and how sharply the road turns.",
+    "The project connected the physical measurements from sensors to firmware and wireless communication. Each stage had a distinct job in getting an alert to the driver.",
+  ],
+];
+export const projects = cases.map(
+  ([slug, pose, company, topic, context, insight, detail], i) => {
+    const p = work[i];
+    return {
+      ...p,
+      slug,
+      pose,
+      company,
+      topic,
+      context,
+      insight,
+      detail: detail || p.detail,
+      tags: p.tags || [topic, "Client website"],
+      title: p.name,
+      summary: p.type === "We3x" ? context : p.text,
+    };
+  },
+);

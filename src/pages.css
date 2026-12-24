@@ -1,0 +1,374 @@
+main:focus {
+  outline: 0;
+}
+.bar {
+  background: #fafaffcf;
+}
+.dev-chip,
+.projectCard,
+.panel,
+.related a,
+.lead,
+.next {
+  background: linear-gradient(136deg, #ffffffdf, #f6f6ff90);
+  border: 1px solid white;
+  box-shadow:
+    0 12px 35px #444a8912,
+    0 3px 8px #424a7210;
+}
+.dev-chip {
+  position: absolute;
+  right: 0;
+  top: 28%;
+  width: 15%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  color: #614bdd;
+  border-radius: 28%;
+  transform: rotate(12deg);
+  backdrop-filter: blur(10px);
+}
+.dev-chip svg {
+  width: 58%;
+  height: 58%;
+}
+.dev-chip:hover {
+  transform: rotate(0deg) translateY(-5px);
+}
+.morph {
+  background: #ffffffeb;
+  color: #27204a;
+}
+.morph:hover svg {
+  color: white;
+}
+.deep,
+.next {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--blue);
+  font-weight: 750;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.deep svg {
+  width: 16px;
+}
+.deep:hover {
+  color: var(--ink);
+  gap: 12px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.projectCard {
+  border-radius: 26px;
+  padding: 13px;
+  position: relative;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.projectCard:hover,
+.related a:hover,
+.next:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px #52379920;
+}
+.cover {
+  height: 94px;
+  overflow: hidden;
+  border-radius: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+  background:
+    radial-gradient(circle at 80% 80%, #ffffffb0, transparent 50%),
+    linear-gradient(120deg, var(--wash, #dfdeff), #f7f8ff);
+}
+.cover svg {
+  color: var(--tone, #6356b0);
+  width: 50px;
+  height: 50px;
+  stroke-width: 1.45;
+  transform: rotate(-8deg);
+  transition: transform 0.35s;
+}
+.projectCard:hover .cover svg {
+  transform: rotate(0) scale(1.08);
+}
+.cover:has(.toon) {
+  height: 175px;
+}
+.cover .toon {
+  width: min(73%, 189px);
+  align-self: end;
+}
+.tint0 {
+  --tone: #be3956;
+  --wash: #ffd6e3;
+}
+.tint1,
+.tint7 {
+  --tone: #147869;
+  --wash: #bfeade;
+}
+.tint3 {
+  --tone: #984579;
+  --wash: #fad7f0;
+}
+.tint4,
+.tint8 {
+  --tone: #365fb3;
+  --wash: #cbdeff;
+}
+.tint5 {
+  --tone: #b64f2a;
+  --wash: #ffdfc8;
+}
+.caption {
+  padding: 20px 10px 12px;
+}
+.caption h3 {
+  font-size: 22px;
+  line-height: 1.22;
+  margin: 10px 0 12px;
+}
+.caption p {
+  font-size: 15px;
+}
+.projectCard > svg {
+  position: absolute;
+  right: 26px;
+  top: 37px;
+  background: white;
+  border-radius: 50%;
+  height: 36px;
+  width: 36px;
+  padding: 9px;
+}
+.projectCard:has(.toon) > svg {
+  top: 202px;
+}
+.projectCard:not(:has(.toon)) > svg {
+  top: 121px;
+}
+.timeline .job {
+  padding-bottom: 22px;
+}
+.stats div {
+  transition: transform 0.25s;
+}
+.stats div:hover {
+  transform: translateX(4px);
+}
+.wheelbox .deep {
+  margin: 16px 0 0;
+}
+.qualities .deep {
+  font-size: 13px;
+}
+.details {
+  padding: 20px 0 80px;
+}
+.lead {
+  margin: 18px 0 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) 1fr;
+  gap: 4%;
+  align-items: center;
+  border-radius: 36px;
+  padding: 4.3%;
+  background:
+    radial-gradient(circle at 80% 70%, #c5c4ff99, transparent 40%),
+    linear-gradient(125deg, #ffffffcf, #f4efffe0);
+  animation: show 0.45s ease;
+}
+.lead h1 {
+  font-size: clamp(38px, 4.6vw, 70px);
+  line-height: 1.08;
+  letter-spacing: -0.062em;
+  margin: 18px 0;
+}
+.lead p {
+  font-size: 17px;
+}
+.tags span {
+  background: #e8e6ff;
+  color: #463893;
+  font-weight: 650;
+}
+.stage {
+  position: relative;
+  isolation: isolate;
+}
+.stage:before {
+  content: "";
+  position: absolute;
+  inset: 9% 4% 0;
+  border-radius: 50%;
+  background: linear-gradient(155deg, #fffb, #b0a1ff);
+  box-shadow:
+    inset 0 0 18px white,
+    0 0 0 10px #ffffff55,
+    0 20px 50px #907aca50;
+}
+.panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.panel,
+.related a,
+.next {
+  border-radius: 24px;
+  padding: 28px;
+}
+.panel h3 {
+  font-size: 24px;
+  margin: 0 0 14px;
+}
+.panel p + p {
+  margin-top: 12px;
+}
+.panel:only-of-type,
+.related,
+.skillLinks {
+  grid-column: 1/-1;
+}
+.related {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 14px;
+}
+.related a {
+  display: grid;
+  grid-template-columns: 1fr 24px;
+  gap: 7px;
+  align-items: center;
+  font-weight: 750;
+  padding: 20px 24px;
+}
+.related small {
+  grid-column: 1/-1;
+  font-size: 11px;
+}
+.skillLinks {
+  flex-wrap: wrap;
+}
+.skillLinks a {
+  border-radius: 36px;
+  padding: 12px 18px;
+  background: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+.skillLinks a:hover,
+.skillLinks [aria-current] {
+  background: var(--ink);
+  color: white;
+}
+.next {
+  display: flex;
+  margin-top: 24px;
+  font-size: 19px;
+  gap: 20px;
+}
+.next svg {
+  margin-left: auto;
+}
+@media (max-width: 950px) {
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lead {
+    grid-template-columns: 1.35fr 1fr;
+  }
+  .lead p {
+    font-size: 15px;
+  }
+  .caption small {
+    font-size: 11px;
+  }
+}
+@media (max-width: 760px) {
+  .lead,
+  .panels {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .stage {
+    width: min(245px, 90%);
+    margin: auto;
+    grid-row: 1;
+  }
+  .lead {
+    padding: 26px 20px;
+  }
+  .lead h1 {
+    font-size: clamp(32px, 8vw, 44px);
+  }
+  .lead .btn {
+    font-size: 13px;
+  }
+  .lead .actions {
+    margin-top: 15px;
+  }
+  .next {
+    flex-wrap: wrap;
+    font-size: 16px;
+    gap: 10px;
+  }
+  .panel,
+  .next {
+    padding: 20px;
+  }
+  .next small {
+    width: 100%;
+  }
+  .details {
+    padding-top: 4px;
+  }
+  .morph {
+    font-size: 12px;
+  }
+  .bar nav {
+    max-height: 72dvh;
+    overflow: auto;
+  }
+}
+@media (max-width: 620px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+  .caption {
+    padding: 16px 7px 8px;
+  }
+  .cover:not(:has(.toon)) {
+    height: 78px;
+  }
+  .projectCard:not(:has(.toon)) > svg {
+    top: 99px;
+  }
+  .projectCard:has(.toon) > svg {
+    top: 195px;
+  }
+  .lead .btn {
+    padding: 0 13px;
+  }
+  .next svg {
+    display: none;
+  }
+}
+.panels:has(.skillLinks) .panel {
+  grid-column: 1/-1;
+}
+.deep:focus-visible {
+  outline-offset: 1px;
+}
