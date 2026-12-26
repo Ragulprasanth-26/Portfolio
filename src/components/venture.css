@@ -1,0 +1,84 @@
+.founder {
+  padding: clamp(23px, 4vw, 52px);
+  border-radius: 32px;
+  background: linear-gradient(115deg, #ebe8ff, #ffffffca 80%);
+  border: 1px solid white;
+  box-shadow: 0 14px 40px #29247610;
+  margin-bottom: 68px;
+}
+.founderTag,
+.founderGrid,
+.founderWork > div {
+  display: flex;
+  gap: 18px;
+}
+.founderTag {
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 28px;
+}
+.founderTag span {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.founderGrid {
+  gap: 7%;
+  align-items: center;
+}
+.founderGrid > div {
+  flex: 1;
+}
+.founder h2 {
+  font-size: clamp(29px, 3vw, 41px);
+  margin-bottom: 18px;
+}
+.founder h2 span {
+  display: block;
+  color: var(--blue);
+}
+.founderWork > div + div {
+  margin-top: 22px;
+}
+.founderWork svg {
+  color: var(--blue);
+  background: #e7e4ff;
+  border-radius: 14px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+}
+.founderWork h3 {
+  font-size: 20px;
+  margin: 0 0 5px;
+}
+.founder p {
+  font-size: 15px;
+}
+.ventureTitle {
+  grid-column: 1/-1;
+}
+@media (max-width: 760px) {
+  .founderGrid,
+  .founderTag {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+  .founderTag {
+    gap: 6px;
+  }
+  .founderWork > div {
+    gap: 10px;
+  }
+  .founderWork svg {
+    width: 33px;
+    height: 33px;
+    padding: 7px;
+  }
+  .founder h2 span {
+    display: inline;
+  }
+}

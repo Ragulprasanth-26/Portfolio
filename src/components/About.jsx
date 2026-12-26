@@ -26,8 +26,8 @@ const milestones = [
   ],
   [
     GraduationCap,
-    "Why I co-founded We3x",
-    "Two friends and I started We3x to build software for local businesses and teach students through hands-on projects.",
+    "Building a venture with two friends",
+    "In August 2026, while continuing at Syncfusion, I co-founded We3x. I work with my co-founders on technical priorities for client projects and practical training for students.",
     "experience/we3x",
   ],
 ];

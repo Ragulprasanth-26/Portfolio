@@ -33,7 +33,7 @@ function ProjectCard({ item, index }) {
         {index < 3 ? <Toon pose={item.pose} /> : null}
       </div>
       <div className="caption">
-        <small>{item.org}</small>
+        <small>{item.type==="We3x"?"We3x · Venture":item.org}</small>
         <h3>{item.title}</h3>
         <p>{item.summary}</p>
       </div>

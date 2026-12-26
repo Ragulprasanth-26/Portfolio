@@ -16,9 +16,12 @@ export default function Details({ group, item }) {
   }[group];
   return (
     <section className="wrap details">
-      <a href={"#" + group} className="deep">
+      <a
+        href={item.slug === "we3x" ? "#venture" : "#" + group}
+        className="deep"
+      >
         <ArrowLeft />
-        Back to {group}
+        Back to {item.slug === "we3x" ? "entrepreneurship" : group}
       </a>
       <div className="lead">
         <div>

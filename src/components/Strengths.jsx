@@ -28,9 +28,9 @@ const strengths = [
   ],
   [
     GraduationCap,
-    "Explaining technical ideas",
-    "At We3x Institute, I help students connect programming concepts to practical work. A familiar business problem gives them a reason to learn how the code works.",
-    "We3x Institute",
+    "Managing project priorities",
+    "At We3x, I work with my co-founders to define what customers need to do first. That helps us decide which features belong in a client project and which can wait.",
+    "We3x · Founder leadership",
   ],
 ];
 export default function Strengths() {

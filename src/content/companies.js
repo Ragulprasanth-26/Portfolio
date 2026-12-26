@@ -13,11 +13,11 @@ const info = [
   [
     "we3x",
     "suit",
-    ["Technical leadership", "Client work", "Education"],
-    "Local businesses",
-    "I lead technical work at We3x Technologies. Our projects range from a boutique storefront to websites for a salon, a pharmaceutical company and an event venue.",
-    "Student learning",
-    "At We3x Institute, I help students connect programming concepts with familiar business problems. Building something a customer could use gives a lesson a practical goal.",
+    ["Entrepreneurship", "Project management", "IT education"],
+    "Setting project priorities",
+    "As CTO, I work with my co-founders to turn a business need into a technical plan. For a boutique, customers need to choose a size and colour. For an event venue, they need to find a suitable space and make an enquiry. Those differences guide what we prioritise.",
+    "Connecting teaching to client needs",
+    "At We3x Institute, I help shape hands-on IT training. A familiar task, like deciding what information belongs on a booking form, gives students a starting point for learning how an interface and a database work together.",
     ["web-mobile", "developer-tools"],
   ],
   [

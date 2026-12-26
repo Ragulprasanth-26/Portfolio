@@ -22,4 +22,3 @@ The 19 detail routes work on static hosting and in the offline copy. Examples in
 
 After building, run python offline.py from the project folder to regenerate Preview.html from dist.
 Edit the About highlights in src/components/About.jsx and the three academic scores in src/components/Education.jsx. Each ring represents the recorded score on its original scale.
-"# Portfolio" 

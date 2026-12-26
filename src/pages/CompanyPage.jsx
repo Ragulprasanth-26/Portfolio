@@ -11,6 +11,9 @@ export default function CompanyPage({ item }) {
       <Panel title={item.second}>
         <p>{item.insight}</p>
       </Panel>
+      {item.slug === "we3x" && (
+        <h3 className="ventureTitle">We3x client projects & related skills</h3>
+      )}
       <LinkList
         links={[
           ...cases.map((p) => "projects/" + p.slug),

@@ -76,7 +76,7 @@ export const roles = [
     "Aug 2026 – Present",
     "Co-Founder & CTO",
     "We3x Technologies & We3x Institute",
-    "I co-founded We3x with two friends. I lead technical work for local businesses and help students learn IT through practical projects.",
+    "I joined Syncfusion as a software engineer in November 2025. In August 2026, I co-founded We3x with two friends while continuing in that role. At We3x, I help decide what we build for local clients and how we teach students.",
   ],
   [
     "Sep 2025 – Nov 2025",

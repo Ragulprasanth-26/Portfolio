@@ -56,8 +56,9 @@ export default function Hero() {
         <h1>Ragul Prasanth</h1>
         <div className="role">Software Engineer</div>
         <p>
-          I build PDF software at <strong>Syncfusion</strong> and lead web
-          development as co-founder and CTO of <strong>We3x</strong>.
+          I develop the EJ2 PDF library at <strong>Syncfusion</strong>.
+          Alongside my engineering role, I co-founded <strong>We3x</strong> to
+          support local businesses and teach students practical IT skills.
         </p>
         <div className="actions">
           <a className="btn blue" href="#projects">
